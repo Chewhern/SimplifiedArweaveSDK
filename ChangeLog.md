@@ -9,3 +9,6 @@ Added StatusCode inside **UploadDataHelper**, it might be better to help develop
 
 # Version 0.0.5
 Slightly modified **ArweaveSecureCreateAndPostDataHelper** and **CurrentRSAOpsHelper** so that developers can choose when to secure clear RSA key.
+
+# Version 0.0.6
+Fixed a bug in **GetTransactionPriceHelper.cs** that caused by misalignment with the latest version of Arweave-JS. 
